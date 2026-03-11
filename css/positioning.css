@@ -1,0 +1,41 @@
+* {
+    color : white
+}
+body{
+    min-height: 200vh;
+}
+
+.kitasan-relative{
+    width: 100px;
+    height: 100px;
+    background-color: violet;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+
+.kitasan-absolute{
+    width: 100px;
+    height: 100px;
+    background-color: firebrick;
+    position: absolute;
+}
+
+.kitasan-fixed{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: fixed;
+    top: 50px;
+    left:10px;
+}
+
+.kitasan-sticky{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    position: sticky;
+    top: 0px;
+    left:200px
+}
+

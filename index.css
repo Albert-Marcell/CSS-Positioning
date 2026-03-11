@@ -1,0 +1,18 @@
+.parent{
+    color: green;
+}
+.parent p {
+    color:red
+}
+.parent > p {
+    color: aqua;
+}
+.parent + p{
+    color:orange
+}
+.parent ~ p{
+    color: goldenrod;
+}
+.parent3 p {
+    color:blue;
+} 
